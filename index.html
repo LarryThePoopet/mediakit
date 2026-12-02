@@ -6,6 +6,10 @@
   <title>LarryIRL — Creator Media Kit & Rates</title>
   <meta name="description" content="Real Puppet that streams games live on Twitch. View channel stats, reach, and sponsorship rates for LarryIRL." />
 
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="avatar.png" />
+  <link rel="apple-touch-icon" href="avatar.png" />
+  
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="LarryIRL" />
@@ -26,7 +30,6 @@
 
   <!-- Discord Embed Sidebar Color -->
   <meta name="theme-color" content="#9146FF" />
-
 
   <style>
     :root {
@@ -243,7 +246,7 @@
             <a href="https://twitch.tv/LarryIRL" target="_blank" rel="noopener noreferrer" class="btn-twitch">Twitch</a>
             <a href="https://youtube.com/LarryIRL" target="_blank" rel="noopener noreferrer" class="btn-youtube">YouTube</a>
             <a href="https://instagram.com/LarryIRL_" target="_blank" rel="noopener noreferrer" class="btn-instagram">Instagram</a>
-            <a href="https://tiktok.com/LarryIRL" target="_blank" rel="noopener noreferrer" class="btn-tiktok">TikTok</a>
+            <a href="https://tiktok.com/@LarryIRL" target="_blank" rel="noopener noreferrer" class="btn-tiktok">TikTok</a>
           </div>
         </div>
       </div>
@@ -332,6 +335,38 @@
     </div>
 
   </div>
+
+  <script>
+    (function () {
+      const img = new Image();
+      img.src = "avatar.png";
+      img.onload = function () {
+        const size = 64;
+        const border = 4;
+        const canvas = document.createElement("canvas");
+        canvas.width = size;
+        canvas.height = size;
+        const ctx = canvas.getContext("2d");
+
+        // Clip outer circle
+        ctx.beginPath();
+        ctx.arc(size / 2, size / 2, size / 2, 0, Math.PI * 2);
+        ctx.closePath();
+        ctx.clip();
+
+        // Draw avatar inside the border
+        ctx.drawImage(img, border, border, size - border * 2, size - border * 2);
+
+        // Draw Twitch purple ring border
+        ctx.beginPath();
+        ctx.arc(size / 2, size / 2, (size - border) / 2, 0, Math.PI * 2);
+        ctx.lineWidth = border;
+        ctx.strokeStyle = "#9146FF";
+        ctx.stroke();
+
+        document.getElementById("favicon").href = canvas.toDataURL("image/png");
+      };
+    })();
+  </script>
 </body>
 </html>
-
