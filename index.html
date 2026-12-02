@@ -6,13 +6,13 @@
   <title>LarryIRL — Creator Media Kit & Rates</title>
   <style>
     :root {
-      --bg: #f8f9fa;
-      --card: #ffffff;
-      --accent: #3d638e;
-      --accent-light: #eef3f8;
-      --text: #1f2328;
-      --muted: #57606a;
-      --border: #e1e4e8;
+      --bg: #0d1117;
+      --card: #161b22;
+      --accent: #58a6ff;
+      --accent-light: rgba(88, 166, 255, 0.12);
+      --text: #f0f6fc;
+      --muted: #8b949e;
+      --border: #30363d;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -32,7 +32,7 @@
       border-radius: 12px;
       padding: 2rem;
       margin-bottom: 1.5rem;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
     }
     .header {
       display: flex;
@@ -44,9 +44,9 @@
       width: 110px;
       height: 110px;
       border-radius: 50%;
-      border: 3px solid var(--text);
+      border: 3px solid var(--accent);
       object-fit: cover;
-      background: #eee;
+      background: #21262d;
     }
     h1 { font-size: 1.85rem; margin-bottom: 0.25rem; }
     .tagline {
@@ -68,18 +68,19 @@
     .socials a {
       text-decoration: none;
       background: var(--accent);
-      color: #fff;
+      color: #0d1117;
       padding: 0.35rem 0.75rem;
       border-radius: 6px;
       font-size: 0.85rem;
-      font-weight: 500;
+      font-weight: 600;
+      transition: opacity 0.15s ease;
     }
-    .socials a:hover { opacity: 0.9; }
+    .socials a:hover { opacity: 0.85; }
     h2 {
       font-size: 1.25rem;
       margin-bottom: 1rem;
       padding-bottom: 0.5rem;
-      border-bottom: 2px solid var(--accent-light);
+      border-bottom: 2px solid var(--border);
     }
     .stats-grid {
       display: grid;
@@ -89,6 +90,7 @@
     }
     .stat-box {
       background: var(--accent-light);
+      border: 1px solid rgba(88, 166, 255, 0.2);
       padding: 1rem;
       border-radius: 8px;
       text-align: center;
@@ -116,6 +118,7 @@
       border: 1px solid var(--border);
     }
     .package {
+      background: var(--bg);
       border: 1px solid var(--border);
       border-radius: 8px;
       padding: 1.15rem;
@@ -133,13 +136,21 @@
     .package-title { font-weight: 700; font-size: 1.05rem; }
     .price {
       background: var(--accent);
-      color: #fff;
+      color: #0d1117;
       padding: 0.25rem 0.65rem;
       border-radius: 20px;
       font-size: 0.85rem;
-      font-weight: 600;
+      font-weight: 700;
     }
     .package p { font-size: 0.92rem; color: var(--muted); }
+    code {
+      background: var(--card);
+      color: var(--accent);
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      font-size: 0.85em;
+    }
     .footer {
       text-align: center;
       font-size: 0.9rem;
@@ -147,6 +158,7 @@
       margin-top: 1rem;
     }
     .footer a { color: var(--accent); font-weight: 600; text-decoration: none; }
+    .footer a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
@@ -158,14 +170,14 @@
         <img src="avatar.png" alt="LarryIRL Avatar" class="avatar" />
         <div>
           <h1>LarryIRL</h1>
-          <div class="tagline">Puppet · Storyteller · Creator</div>
+          <div class="tagline">Puppet · Storyteller · Creator · Friend Haver</div>
           <div class="meta">📍 Based in Australia &nbsp;|&nbsp; ✉️ emailLarryIRL@gmail.com</div>
           <div class="socials">
-            <a href="https://twitch.tv" target="_blank">Twitch</a>
-            <a href="https://youtube.com" target="_blank">YouTube</a>
-            <a href="https://instagram.com_" target="_blank">Instagram</a>
-            <a href="https://tiktok.com" target="_blank">TikTok</a>
-            <a href="https://x.com" target="_blank">X / Twitter</a>
+            <a href="https://twitch.tv/LarryIRL" target="_blank">Twitch</a>
+            <a href="https://youtube.com/LarryIRL" target="_blank">YouTube</a>
+            <a href="https://instagram.com/LarryIRL_" target="_blank">Instagram</a>
+            <a href="https://tiktok.com/LarryIRL" target="_blank">TikTok</a>
+            <!-- <a href="https://x.com/LarryIRL" target="_blank">X / Twitter</a> -->
           </div>
         </div>
       </div>
