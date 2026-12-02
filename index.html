@@ -8,10 +8,15 @@
 
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LarryIRL" />
   <meta property="og:url" content="https://larryirl.com" />
   <meta property="og:title" content="LarryIRL — Creator Media Kit & Rates" />
   <meta property="og:description" content="Real Puppet that streams games live on Twitch. ~85 Avg CCV · ~8,800+ Combined Reach · Sponsorship Packages & Rates." />
   <meta property="og:image" content="https://larryirl.comavatar.png" />
+  <meta property="og:image:secure_url" content="https://larryirl.comavatar.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
 
   <!-- X / Twitter Card -->
   <meta name="twitter:card" content="summary" />
@@ -131,26 +136,6 @@
       border-bottom: 2px solid var(--border);
     }
 
-    /* Twitch Responsive 16:9 Embed */
-    .twitch-embed-wrapper {
-      position: relative;
-      width: 100%;
-      padding-bottom: 56.25%;
-      border-radius: 8px;
-      overflow: hidden;
-      border: 1px solid var(--border);
-      background: #000000;
-    }
-    .twitch-embed-wrapper #twitch-player,
-    .twitch-embed-wrapper iframe {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
-
     .stats-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
@@ -257,35 +242,14 @@
             <a href="https://twitch.tv/LarryIRL" target="_blank" rel="noopener noreferrer" class="btn-twitch">Twitch</a>
             <a href="https://youtube.com/LarryIRL" target="_blank" rel="noopener noreferrer" class="btn-youtube">YouTube</a>
             <a href="https://instagram.com/LarryIRL_" target="_blank" rel="noopener noreferrer" class="btn-instagram">Instagram</a>
-            <a href="https://tiktok.com/@LarryIRL" target="_blank" rel="noopener noreferrer" class="btn-tiktok">TikTok</a>
+            <a href="https://tiktok.com/LarryIRL" target="_blank" rel="noopener noreferrer" class="btn-tiktok">TikTok</a>
           </div>
         </div>
       </div>
       <p style="margin-top: 1.25rem;">
-        Real Puppet that streams games live on Twitch. Focused on community, comedy, & interactivity ✦ @LarryIRL ✦ mediakit.larryirl.com ✦ emailLarryIRL@gmail.com
+        Real Puppet that streams games live on Twitch. Focused on community, comedy, & interactivity ✦ @LarryIRL ✦ ://larryirl.com ✦ emailLarryIRL@gmail.com
       </p>
     </div>
-
-    <!-- TWITCH LIVE STREAM PREVIEW -->
-    <div class="card">
-      <h2>Live Stream Preview · <a href="https://twitch.tv" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">Twitch.tv/LarryIRL</a></h2>
-      <div class="twitch-embed-wrapper">
-        <div id="twitch-player"></div>
-      </div>
-    </div>
-
-    <script src="https://player.twitch.tv/js/embed/v1.js"></script>
-    <script type="text/javascript">
-      var options = {
-        width: "100%",
-        height: "100%",
-        channel: "larryirl",
-        muted: true,
-        parent: ["larryirl.com", "://larryirl.com", "://larryirl.com", "larryirl.github.io"]
-      };
-      var player = new Twitch.Player("twitch-player", options);
-      player.setMuted(true);
-    </script>
 
     <!-- CHANNEL REACH -->
     <div class="card">
@@ -322,14 +286,34 @@
       <div class="package">
         <div class="package-header">
           <span class="package-title">Dedicated Sponsored Stream (1–2 Hours)</span>
-          <a href="mailto:emailLarryIRL@gmail.com" class="price-btn">$80 USD / hour ($80–$160)</a>
+          <a href="mailto:emailLarryIRL@gmail.com" class="price-btn">$80 USD</a>
         </div>
         <p>Includes full gameplay showcase on Twitch, pinned chat link, custom <code>!command</code>, and stream title integration.</p>
       </div>
       <div class="package">
         <div class="package-header">
           <span class="package-title">Cross-Platform Short-Form Add-On</span>
-          <a href="mailto:emailLarryIRL@gmail.com" class="price-btn">+$30 USD (or Free w/ 2-Hr Stream)</a>
+          <a href="mailto:emailLarryIRL@gmail.com" class="price-btn">+30 USD</a>
+        </div>
+        <p>Includes 1 edited vertical highlight clip posted across YouTube Shorts, Instagram Reels, and TikTok.</p>
+      </div>
+      <div class="package">
+        <div class="package-header">
+          <span class="package-title">Custom Campaigns & Ambassador Partnerships</span>
+              <!-- SPONSORSHIP PACKAGES -->
+    <div class="card">
+      <h2>Sponsorship Packages & Standard Rates (USD)</h2>
+      <div class="package">
+        <div class="package-header">
+          <span class="package-title">Dedicated Sponsored Stream (1–2 Hours)</span>
+          <a href="mailto:emailLarryIRL@gmail.com" class="price-btn">$80 USD</a>
+        </div>
+        <p>Includes full gameplay showcase on Twitch, pinned chat link, custom <code>!command</code>, and stream title integration.</p>
+      </div>
+      <div class="package">
+        <div class="package-header">
+          <span class="package-title">Cross-Platform Short-Form Add-On</span>
+          <a href="mailto:emailLarryIRL@gmail.com" class="price-btn">+30 USD</a>
         </div>
         <p>Includes 1 edited vertical highlight clip posted across YouTube Shorts, Instagram Reels, and TikTok.</p>
       </div>
@@ -349,3 +333,4 @@
   </div>
 </body>
 </html>
+
