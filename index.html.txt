@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LarryIRL — Creator Media Kit & Rates</title>
+  <style>
+    :root {
+      --bg: #f8f9fa;
+      --card: #ffffff;
+      --accent: #3d638e;
+      --accent-light: #eef3f8;
+      --text: #1f2328;
+      --muted: #57606a;
+      --border: #e1e4e8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .avatar {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      border: 3px solid var(--text);
+      object-fit: cover;
+      background: #eee;
+    }
+    h1 { font-size: 1.85rem; margin-bottom: 0.25rem; }
+    .tagline {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 1rem;
+      margin-bottom: 0.5rem;
+    }
+    .meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+    .socials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .socials a {
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff;
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .socials a:hover { opacity: 0.9; }
+    h2 {
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--accent-light);
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+    .stat-box {
+      background: var(--accent-light);
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
+    }
+    .stat-num {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .platform-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.6rem;
+      font-size: 0.95rem;
+    }
+    .platform-list li {
+      background: var(--bg);
+      padding: 0.6rem 0.9rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+    .package {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.15rem;
+      margin-bottom: 1rem;
+    }
+    .package:last-child { margin-bottom: 0; }
+    .package-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.4rem;
+    }
+    .package-title { font-weight: 700; font-size: 1.05rem; }
+    .price {
+      background: var(--accent);
+      color: #fff;
+      padding: 0.25rem 0.65rem;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .package p { font-size: 0.92rem; color: var(--muted); }
+    .footer {
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 1rem;
+    }
+    .footer a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- HEADER & BIO -->
+    <div class="card">
+      <div class="header">
+        <img src="avatar.png" alt="LarryIRL Avatar" class="avatar" />
+        <div>
+          <h1>LarryIRL</h1>
+          <div class="tagline">Puppet · Storyteller · Creator</div>
+          <div class="meta">📍 Based in Australia &nbsp;|&nbsp; ✉️ emailLarryIRL@gmail.com</div>
+          <div class="socials">
+            <a href="https://twitch.tv" target="_blank">Twitch</a>
+            <a href="https://youtube.com" target="_blank">YouTube</a>
+            <a href="https://instagram.com_" target="_blank">Instagram</a>
+            <a href="https://tiktok.com" target="_blank">TikTok</a>
+            <a href="https://x.com" target="_blank">X / Twitter</a>
+          </div>
+        </div>
+      </div>
+      <p style="margin-top: 1.25rem;">
+        I’m Larry—an interactive puppet creator bringing high-energy storytelling, comedy, and community-driven gameplay to Twitch and short-form video. My streams focus on survival crafting, indie gems, and chaotic multiplayer adventures where chat is part of the show.
+      </p>
+    </div>
+
+    <!-- CHANNEL REACH -->
+    <div class="card">
+      <h2>Channel Reach & Analytics (30-Day Snapshot)</h2>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-num">~85</div>
+          <div class="stat-label">Avg. Concurrent Viewers</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">213</div>
+          <div class="stat-label">Recent Peak CCV</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">3,000+</div>
+          <div class="stat-label">Monthly Hours Watched</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">~8,800+</div>
+          <div class="stat-label">Combined Reach</div>
+        </div>
+      </div>
+      <ul class="platform-list">
+        <li><strong>Twitch:</strong> ~4,940+ followers</li>
+        <li><strong>YouTube:</strong> ~1,490 subscribers</li>
+        <li><strong>Instagram:</strong> ~1,400+ followers</li>
+        <li><strong>TikTok:</strong> ~988 followers (13.5K+ likes)</li>
+      </ul>
+    </div>
+
+    <!-- SPONSORSHIP PACKAGES -->
+    <div class="card">
+      <h2>Sponsorship Packages & Standard Rates (USD)</h2>
+      <div class="package">
+        <div class="package-header">
+          <span class="package-title">Dedicated Sponsored Stream (1–2 Hours)</span>
+          <span class="price">$80 USD / hour ($80–$160)</span>
+        </div>
+        <p>Includes full gameplay showcase on Twitch, pinned chat link, custom <code>!command</code>, and stream title integration.</p>
+      </div>
+      <div class="package">
+        <div class="package-header">
+          <span class="package-title">Cross-Platform Short-Form Add-On</span>
+          <span class="price">+$30 USD (or Free w/ 2-Hr Stream)</span>
+        </div>
+        <p>Includes 1 edited vertical highlight clip posted across YouTube Shorts, Instagram Reels, and TikTok.</p>
+      </div>
+      <div class="package">
+        <div class="package-header">
+          <span class="package-title">Custom Campaigns & Ambassador Partnerships</span>
+          <span class="price">Custom Quote</span>
+        </div>
+        <p>Open to multi-stream bundles, community key giveaways, and long-term creator partnerships.</p>
+      </div>
+    </div>
+
+    <div class="footer">
+      Ready to collaborate? Email <a href="mailto:emailLarryIRL@gmail.com">emailLarryIRL@gmail.com</a>
+    </div>
+
+  </div>
+</body>
+</html>
