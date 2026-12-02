@@ -229,6 +229,35 @@
     }
     .footer a { color: var(--accent); font-weight: 600; text-decoration: none; }
     .footer a:hover { text-decoration: underline; }
+    
+    /* Brands & Charities Logo Grid */
+    .logo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 1rem;
+      align-items: center;
+    }
+    .logo-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+      height: 85px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.15s ease, transform 0.12s ease;
+    }
+    .logo-item:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .logo-item img {
+      max-width: 100%;
+      max-height: 50px;
+      object-fit: contain;
+    }
+    
   </style>
 </head>
 <body>
@@ -283,7 +312,23 @@
         <li><strong>TikTok:</strong> ~988 followers (13.5K+ likes)</li>
       </ul>
     </div>
-    
+
+    <!-- BRAND & CHARITIES -->
+    <div class="card">
+      <h2>Brand & Charities I've Worked With</h2>
+      <div class="logo-grid">
+        <!-- LOGO 1 -->
+        <div class="logo-item">
+          <img src="logos/brand1.png" alt="Brand 1 Name" />
+        </div>
+        <!-- LOGO 2 -->
+        <div class="logo-item">
+          <img src="logos/brand2.png" alt="Brand 2 Name" />
+        </div>
+        <!-- LOGO 3 -->
+      </div>
+    </div>
+
     <!-- SPONSORSHIP PACKAGES -->
     <div class="card">
       <h2>Sponsorship Packages & Standard Rates (USD)</h2>
