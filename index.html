@@ -141,6 +141,7 @@
       border: 1px solid var(--border);
       background: #000000;
     }
+    .twitch-embed-wrapper #twitch-player,
     .twitch-embed-wrapper iframe {
       position: absolute;
       top: 0;
@@ -267,15 +268,24 @@
 
     <!-- TWITCH LIVE STREAM PREVIEW -->
     <div class="card">
-      <h2>Live Stream Preview · <a href="https://twitch.tv" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">twitch.tv/LarryIRL</a></h2>
+      <h2>Live Stream Preview · <a href="https://twitch.tv" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">Twitch.tv/LarryIRL</a></h2>
       <div class="twitch-embed-wrapper">
-        <iframe
-          src="https://twitch.tv"
-          allowfullscreen="true"
-          title="twitch.tv/LarryIRL">
-        </iframe>
+        <div id="twitch-player"></div>
       </div>
     </div>
+
+    <script src="https://player.twitch.tv/js/embed/v1.js"></script>
+    <script type="text/javascript">
+      var options = {
+        width: "100%",
+        height: "100%",
+        channel: "larryirl",
+        muted: true,
+        parent: ["larryirl.com", "://larryirl.com", "://larryirl.com", "larryirl.github.io"]
+      };
+      var player = new Twitch.Player("twitch-player", options);
+      player.setMuted(true);
+    </script>
 
     <!-- CHANNEL REACH -->
     <div class="card">
