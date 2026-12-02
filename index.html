@@ -34,12 +34,12 @@
   <style>
     :root {
       --bg: #0d1117;
-      --card: #161b22;
+      --card: rgba(22, 27, 34, 0.78);
       --accent: #58a6ff;
       --accent-light: rgba(88, 166, 255, 0.12);
       --text: #f0f6fc;
       --muted: #8b949e;
-      --border: #30363d;
+      --border: rgba(48, 54, 61, 0.85);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -61,6 +61,8 @@
     }
     .card {
       background: var(--card);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 2rem;
