@@ -219,6 +219,74 @@
       border-radius: 6px;
       border: 1px solid var(--border);
     }
+
+    /* Audience Demographics */
+    .demo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+    .demo-group h3 {
+      font-size: 0.95rem;
+      color: var(--text);
+      margin-bottom: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .demo-item {
+      margin-bottom: 0.75rem;
+    }
+    .demo-item:last-child {
+      margin-bottom: 0;
+    }
+    .demo-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      margin-bottom: 0.3rem;
+      color: var(--text);
+    }
+    .demo-label span:last-child {
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .demo-bar-bg {
+      width: 100%;
+      height: 8px;
+      background: var(--bg);
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+    .demo-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #9146FF, #58a6ff);
+      border-radius: 999px;
+    }
+        .engaged-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+    .engaged-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.85rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+    .engaged-box strong {
+      font-size: 1.25rem;
+      color: var(--accent);
+    }
+    .engaged-box span {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    
     .package {
       background: var(--bg);
       border: 1px solid var(--border);
@@ -274,7 +342,7 @@
     .footer a { color: var(--accent); font-weight: 600; text-decoration: none; }
     .footer a:hover { text-decoration: underline; }
 
-        /* Sponsorship Rates Table */
+    /* Sponsorship Rates Table */
     .table-wrap {
       overflow-x: auto;
       border-radius: 8px;
@@ -382,7 +450,7 @@
         </div>
       </div>
     <p style="margin-top: 1.25rem;">
-      Real Puppet that streams games live! Focused on community, comedy, &amp; interactivity <br>✦ @LarryIRL ✦ https://larryirl.com ✦ <a href="mailto:emailLarryIRL@gmail.com" style="color: var(--accent); text-decoration: none; font-weight: 600;">emailLarryIRL@gmail.com</a>
+      Real Puppet that streams games live! Focused on community, comedy, &amp; interactivity <br>✦ @LarryIRL ✦ mediakit.LarryIRL.com ✦ <a href="mailto:emailLarryIRL@gmail.com" style="color: var(--accent); text-decoration: none; font-weight: 600;">emailLarryIRL@gmail.com</a>
     </p>
     </div>
 
@@ -414,6 +482,64 @@
         <li><strong>TikTok:</strong> ~1,120 followers (13.5K+ likes)</li>
         <li><strong>X / Twitter:</strong> ~1,020+ followers</li>
       </ul>
+    </div>
+
+    <!-- AUDIENCE DEMOGRAPHICS -->
+    <div class="card">
+      <h2>Audience Demographics &amp; Engagement (Twitch 30-Day)</h2>
+
+      <div class="engaged-strip">
+        <div class="engaged-box">
+          <strong>2,248</strong>
+          <span>Engaged Viewers (5+ Min Watch Time)</span>
+        </div>
+        <div class="engaged-box">
+          <strong>72%</strong>
+          <span>New Engaged Viewers (High Discovery)</span>
+        </div>
+        <div class="engaged-box">
+          <strong>34%</strong>
+          <span>Returning Engaged Viewers (Loyal Core)</span>
+        </div>
+      </div>
+
+      <div class="demo-grid">
+        <div class="demo-group">
+          <h3>Top Regions (82% Tier-1)</h3>
+          <div class="demo-item">
+            <div class="demo-label"><span>🇺🇸 United States</span><span>45%</span></div>
+            <div class="demo-bar-bg"><div class="demo-bar-fill" style="width: 45%;"></div></div>
+          </div>
+          <div class="demo-item">
+            <div class="demo-label"><span>🇦🇺 Australia</span><span>20%</span></div>
+            <div class="demo-bar-bg"><div class="demo-bar-fill" style="width: 20%;"></div></div>
+          </div>
+          <div class="demo-item">
+            <div class="demo-label"><span>🇬🇧 United Kingdom</span><span>11%</span></div>
+            <div class="demo-bar-bg"><div class="demo-bar-fill" style="width: 11%;"></div></div>
+          </div>
+          <div class="demo-item">
+            <div class="demo-label"><span>🇨🇦 Canada</span><span>6%</span></div>
+            <div class="demo-bar-bg"><div class="demo-bar-fill" style="width: 6%;"></div></div>
+          </div>
+        </div>
+
+        <div class="demo-group">
+          <h3>Viewing Platform</h3>
+          <div class="demo-item">
+            <div class="demo-label"><span>🤖 Android App</span><span>41%</span></div>
+            <div class="demo-bar-bg"><div class="demo-bar-fill" style="width: 41%;"></div></div>
+          </div>
+          <div class="demo-item">
+            <div class="demo-label"><span>💻 Web / Desktop</span><span>33%</span></div>
+            <div class="demo-bar-bg"><div class="demo-bar-fill" style="width: 33%;"></div></div>
+          </div>
+          <div class="demo-item">
+            <div class="demo-label"><span>📱 iOS App</span><span>25%</span></div>
+            <div class="demo-bar-bg"><div class="demo-bar-fill" style="width: 25%;"></div></div>
+          </div>
+        </div>
+      </div>
     </div>
 
     <!-- COMMUNITY & CONTENT FOCUS -->
