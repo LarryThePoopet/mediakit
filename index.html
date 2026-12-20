@@ -273,6 +273,55 @@
     }
     .footer a { color: var(--accent); font-weight: 600; text-decoration: none; }
     .footer a:hover { text-decoration: underline; }
+
+        /* Sponsorship Rates Table */
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+    .rates-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+    .rates-table th {
+      background: rgba(88, 166, 255, 0.08);
+      color: var(--text);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .rates-table td {
+      padding: 1rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+    }
+    .rates-table tr:last-child td {
+      border-bottom: none;
+    }
+    .rates-table tr:hover td {
+      background: rgba(255, 255, 255, 0.02);
+    }
+    .rates-table .pkg-name {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text);
+      margin-bottom: 0.25rem;
+    }
+    .rates-table .pkg-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .rates-table .rate-col {
+      text-align: right;
+      white-space: nowrap;
+      width: 1%;
+    }
     
     /* Brands & Charities Logo Grid */
     .logo-grid {
@@ -419,52 +468,64 @@
 
     <!-- SPONSORSHIP PACKAGES -->
     <div class="card">
-      <h2>Sponsorship Packages & Standard Rates (USD)</h2>
-
-      <div class="package">
-        <div class="package-header">
-          <span class="package-title">Dedicated Sponsored Stream (1 Hour)</span>
-          <a href="mailto:emailLarryIRL@gmail.com" class="price-btn">$80 USD</a>
-        </div>
-        <p>Full 1-hour gameplay showcase on Twitch, pinned chat link, custom <code>!command</code>, and stream title integration.</p>
+      <h2>Sponsorship Packages &amp; Standard Rates (USD)</h2>
+      <div class="table-wrap">
+        <table class="rates-table">
+          <thead>
+            <tr>
+              <th>Package &amp; Deliverables</th>
+              <th class="rate-col">Rate (USD)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <div class="pkg-name">Dedicated Stream (1 Hr)</div>
+                <div class="pkg-desc">Live Twitch gameplay, pinned chat link, custom <code>!command</code>, and title integration.</div>
+              </td>
+              <td class="rate-col">
+                <a href="mailto:emailLarryIRL@https://gmail.com" class="price-btn">$80 USD</a>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <div class="pkg-name">Dedicated Stream (2 Hrs + Extras)</div>
+                <div class="pkg-desc">2-hour Twitch gameplay showcase with stream integrations, <strong>plus free vertical short-form clip</strong> ($30 value).</div>
+              </td>
+              <td class="rate-col">
+                <a href="mailto:emailLarryIRL@https://gmail.com" class="price-btn">$160 USD</a>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <div class="pkg-name">Short-Form Video Add-On</div>
+                <div class="pkg-desc">1 vertical highlight clip posted to YouTube Shorts, Reels, and TikTok <em>(free with 2-hr stream)</em>.</div>
+              </td>
+              <td class="rate-col">
+                <a href="mailto:emailLarryIRL@https://gmail.com" class="price-btn">+$30 USD</a>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <div class="pkg-name">Hardware &amp; Peripherals</div>
+                <div class="pkg-desc">Gifted gear for organic use, or $180 Full Showcase (puppet unboxing video, live handcam demo, 30-day panel &amp; command).</div>
+              </td>
+              <td class="rate-col">
+                <a href="mailto:emailLarryIRL@https://gmail.com" class="price-btn">Let's Connect!</a>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <div class="pkg-name">Custom Campaigns</div>
+                <div class="pkg-desc">Multi-stream bundles, community key giveaways, and long-term creator partnerships.</div>
+              </td>
+              <td class="rate-col">
+                <a href="mailto:emailLarryIRL@https://gmail.com" class="price-btn">Custom Quote</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
       </div>
-
-      <div class="package">
-        <div class="package-header">
-          <span class="package-title">Dedicated Sponsored Stream (2 Hours + Extras Included)</span>
-          <a href="mailto:emailLarryIRL@gmail.com" class="price-btn">$160 USD</a>
-        </div>
-        <p>Full 2-hour gameplay showcase on Twitch with all stream integrations, <strong>plus the Cross-Platform Short-Form Extras included free</strong> ($30 value).</p>
-      </div>
-
-      <div class="package">
-        <div class="package-header">
-          <span class="package-title">Cross-Platform Short-Form Extras</span>
-          <a href="mailto:emailLarryIRL@gmail.com" class="price-btn">+$30 USD</a>
-        </div>
-        <p>1 edited vertical highlight clip posted across YouTube Shorts, Instagram Reels, and TikTok. <em>(Included free with the 2-hour package.)</em></p>
-      </div>
-
-      <div class="package">
-        <div class="package-header">
-          <span class="package-title">Hardware & Peripherals — Gifted Gear (or $180 USD Full Showcase)</span>
-          <a href="mailto:emailLarryIRL@gmail.com" class="price-btn">Let's Connect!</a>
-        </div>
-        <p>Open to gifted hardware for organic on-stream use, or book a $180 USD Full Showcase (cross-platform puppet unboxing video, live stream demo + handcam, and 30-day !command & panel link).</p>
-      </div>
-
-      <div class="package">
-        <div class="package-header">
-          <span class="package-title">Custom Campaigns & Ambassador Partnerships</span>
-          <a href="mailto:emailLarryIRL@gmail.com" class="price-btn">Custom Quote</a>
-        </div>
-        <p>Open to multi-stream bundles, community key giveaways, and long-term creator partnerships.</p>
-      </div>
-      
-    </div>
-
-     <div class="footer">
-       Ready to collaborate? Email <a href="mailto:emailLarryIRL@gmail.com">emailLarryIRL@gmail.com</a>
     </div>
     
   </div>
